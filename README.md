@@ -27,7 +27,7 @@ Laban et al. (2025, arXiv:2505.06120) report that LLMs "get lost" in multi-turn 
     harness_overlay/            our changes to the upstream Laban et al. harness (Bedrock adapter, instruction subsets)
     scripts/setup_harness.sh    fetches the upstream harness at the pinned commit and applies the overlay
     figures/figM1_metric.pdf    Figure 1 as it appears in the paper
-    paper/                      submitted (anonymous, review) version: PDF + LaTeX source
+    paper/                      camera-ready version (16 Nov 2026): PDF + LaTeX source
 
 ## Install
 
